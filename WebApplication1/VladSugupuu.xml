@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<inimene sAasta="1940" aSAasta="1945">
+	<nimi>Valery</nimi>
+	<aNimi>Lena</aNimi>
+	<lapsed>
+		<inimene sAasta="1970" aSAasta="1960">
+			<nimi>Iurii</nimi>
+			<aNimi>Sofia</aNimi>
+			<lapsed>
+				<inimene sAasta="2007">
+					<nimi>Vlad</nimi>
+				</inimene>
+				<inimene sAasta="1995">
+					<nimi>Nikita</nimi>
+				</inimene>
+			</lapsed>
+		</inimene>
+	</lapsed>
+</inimene>
